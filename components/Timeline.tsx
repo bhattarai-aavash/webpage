@@ -38,7 +38,7 @@ export default function Timeline() {
               <span className="absolute -left-[31px] top-2 h-3 w-3 rounded-full bg-accent" />
               <h3 className="text-xl font-semibold text-white">{item.role}</h3>
               <p className="mt-1 text-sm text-muted">
-                {item.company} | {item.dates}
+                {item.company} | {item.location} | {item.dates}
               </p>
               <ul className="mt-3 space-y-2 text-sm text-muted">
                 {item.bullets.map((point) => (

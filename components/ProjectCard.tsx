@@ -45,24 +45,28 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <Link href={`/projects/${project.slug}`} className="font-semibold text-accent hover:underline">
           Case Study
         </Link>
-        <a
-          href={project.github || "#"}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center gap-1 text-muted hover:text-white"
-        >
-          <FiGithub />
-          GitHub
-        </a>
-        <a
-          href={project.demo || "#"}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center gap-1 text-muted hover:text-white"
-        >
-          <FiExternalLink />
-          Live Demo
-        </a>
+        {project.github ? (
+          <a
+            href={project.github}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 text-muted hover:text-white"
+          >
+            <FiGithub />
+            GitHub
+          </a>
+        ) : null}
+        {project.demo ? (
+          <a
+            href={project.demo}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 text-muted hover:text-white"
+          >
+            <FiExternalLink />
+            Live Demo
+          </a>
+        ) : null}
       </div>
     </motion.article>
   );

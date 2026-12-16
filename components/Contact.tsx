@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import { FiGithub, FiLinkedin, FiMail, FiMapPin } from "react-icons/fi";
 import { personalInfo } from "@/lib/data";
 
 export default function Contact() {
@@ -21,7 +21,13 @@ export default function Contact() {
             Open to full-time opportunities, contract work, and product collaborations.
           </p>
           <div className="mt-6 space-y-3 text-sm text-muted">
-            <a href={`mailto:${personalInfo.email}`} className="inline-flex items-center gap-2 hover:text-white">
+            {personalInfo.location ? (
+              <p className="flex items-center gap-2">
+                <FiMapPin />
+                {personalInfo.location}
+              </p>
+            ) : null}
+            <a href={`mailto:${personalInfo.email}`} className="flex w-fit items-center gap-2 hover:text-white">
               <FiMail />
               {personalInfo.email}
             </a>
@@ -30,7 +36,7 @@ export default function Contact() {
                 href={personalInfo.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-2 hover:text-white"
+                className="flex w-fit items-center gap-2 hover:text-white"
               >
                 <FiLinkedin />
                 LinkedIn
@@ -40,7 +46,7 @@ export default function Contact() {
               href={personalInfo.github}
               target="_blank"
               rel="noreferrer"
-              className="flex items-center gap-2 hover:text-white"
+              className="flex w-fit items-center gap-2 hover:text-white"
             >
               <FiGithub />
               GitHub

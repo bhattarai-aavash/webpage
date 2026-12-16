@@ -37,6 +37,7 @@ export default function Hero() {
             </a>
             <a
               href={withBasePath(personalInfo.resumeUrl)}
+              download="Aavash_Bhattarai_Resume.pdf"
               className="rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
             >
               Download Resume
