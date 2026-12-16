@@ -14,16 +14,16 @@ export default function Skills() {
       className="py-20"
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-2xl font-bold text-white sm:text-3xl">Skills</h2>
+        <h2 className="text-2xl font-bold text-fg sm:text-3xl">Skills</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((group) => (
-            <div key={group.category} className="rounded-xl border border-white/10 bg-surface p-5">
-              <h3 className="text-lg font-semibold text-white">{group.category}</h3>
+            <div key={group.category} className="rounded-xl border border-fg/10 bg-surface p-5">
+              <h3 className="text-lg font-semibold text-fg">{group.category}</h3>
               <div className="mt-4 flex flex-wrap gap-2">
                 {group.items.map((skill) => (
                   <span
                     key={skill}
-                    className="rounded-full border border-white/15 bg-bg px-3 py-1 text-xs text-muted"
+                    className="rounded-full border border-fg/15 bg-bg px-3 py-1 text-xs text-muted"
                   >
                     {skill}
                   </span>

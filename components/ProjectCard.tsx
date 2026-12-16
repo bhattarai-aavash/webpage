@@ -15,10 +15,10 @@ export default function ProjectCard({ project }: ProjectCardProps) {
     <motion.article
       whileHover={{ scale: 1.02, y: -4 }}
       transition={{ type: "spring", stiffness: 260, damping: 18 }}
-      className="group rounded-2xl border border-white/10 bg-surface p-4 shadow-sm"
+      className="group rounded-2xl border border-fg/10 bg-surface p-4 shadow-sm"
     >
       {project.image ? (
-        <div className="overflow-hidden rounded-xl border border-white/10">
+        <div className="overflow-hidden rounded-xl border border-fg/10">
           <img
             src={publicAssetUrl(project.image)}
             alt={project.title}
@@ -30,12 +30,12 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           />
         </div>
       ) : null}
-      <h3 className="mt-4 text-xl font-semibold text-white">{project.title}</h3>
+      <h3 className="mt-4 text-xl font-semibold text-fg">{project.title}</h3>
       <p className="mt-2 text-sm text-muted">{project.description}</p>
 
       <div className="mt-4 flex flex-wrap gap-2">
         {project.tech.map((tech) => (
-          <span key={tech} className="rounded-full bg-bg px-3 py-1 text-xs text-muted">
+          <span key={tech} className="rounded-full border border-fg/10 bg-bg px-3 py-1 text-xs text-muted">
             {tech}
           </span>
         ))}
@@ -50,7 +50,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             href={project.github}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 text-muted hover:text-white"
+            className="inline-flex items-center gap-1 text-muted hover:text-fg"
           >
             <FiGithub />
             GitHub
@@ -61,7 +61,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             href={project.demo}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 text-muted hover:text-white"
+            className="inline-flex items-center gap-1 text-muted hover:text-fg"
           >
             <FiExternalLink />
             Live Demo

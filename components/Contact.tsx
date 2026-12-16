@@ -16,7 +16,7 @@ export default function Contact() {
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-xl">
-          <h2 className="text-2xl font-bold text-white sm:text-3xl">Contact</h2>
+          <h2 className="text-2xl font-bold text-fg sm:text-3xl">Contact</h2>
           <p className="mt-3 text-muted">
             Open to full-time opportunities, contract work, and product collaborations.
           </p>
@@ -27,7 +27,7 @@ export default function Contact() {
                 {personalInfo.location}
               </p>
             ) : null}
-            <a href={`mailto:${personalInfo.email}`} className="flex w-fit items-center gap-2 hover:text-white">
+            <a href={`mailto:${personalInfo.email}`} className="flex w-fit items-center gap-2 hover:text-fg">
               <FiMail />
               {personalInfo.email}
             </a>
@@ -36,7 +36,7 @@ export default function Contact() {
                 href={personalInfo.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="flex w-fit items-center gap-2 hover:text-white"
+                className="flex w-fit items-center gap-2 hover:text-fg"
               >
                 <FiLinkedin />
                 LinkedIn
@@ -46,7 +46,7 @@ export default function Contact() {
               href={personalInfo.github}
               target="_blank"
               rel="noreferrer"
-              className="flex w-fit items-center gap-2 hover:text-white"
+              className="flex w-fit items-center gap-2 hover:text-fg"
             >
               <FiGithub />
               GitHub

@@ -16,12 +16,6 @@ export const personalInfo: PersonalInfo = {
 export const about = {
   profileImage: "/images/aavash.jpeg",
   bio: `AI engineer based in Richmond, Virginia who builds production agentic systems and deploys them with clients — LLM agents, RAG, and evaluations in Python and TypeScript, shipped on AWS and Azure with Kubernetes and Terraform. With an M.S. in Computer Science from the University of Wyoming, my work spans offline eval pipelines, distributed ML and forecasting systems, edge computer vision on NVIDIA Jetson, and full-stack AI applications.`,
-  stats: [
-    { label: "Years of Experience", value: "3+" },
-    { label: "Concurrent Requests", value: "1,000+" },
-    { label: "RAG Docs Indexed", value: "50,000+" },
-    { label: "Inference Cost Cut", value: "40%+" },
-  ],
 };
 
 export const skills: SkillCategory[] = [

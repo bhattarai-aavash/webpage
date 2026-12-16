@@ -22,7 +22,7 @@ export default function Hero() {
           <motion.p variants={item} className="mb-4 text-sm uppercase tracking-[0.3em] text-accent">
             {personalInfo.name}
           </motion.p>
-          <motion.h1 variants={item} className="text-4xl font-bold text-white sm:text-5xl lg:text-6xl">
+          <motion.h1 variants={item} className="text-4xl font-bold text-fg sm:text-5xl lg:text-6xl">
             {personalInfo.title}
           </motion.h1>
           <motion.p variants={item} className="mt-6 text-base text-muted sm:text-lg">
@@ -38,7 +38,7 @@ export default function Hero() {
             <a
               href={withBasePath(personalInfo.resumeUrl)}
               download="Aavash_Bhattarai_Resume.pdf"
-              className="rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              className="rounded-full border border-fg/20 px-6 py-3 text-sm font-semibold text-fg transition hover:bg-fg/10"
             >
               Download Resume
             </a>

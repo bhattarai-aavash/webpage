@@ -27,12 +27,12 @@ export default function ProjectPage({ params }: ProjectPageProps) {
           ← Back to Projects
         </Link>
 
-        <article className="mt-6 rounded-2xl border border-white/10 bg-surface p-6 sm:p-8">
-          <h1 className="text-3xl font-bold text-white">{project.title}</h1>
+        <article className="mt-6 rounded-2xl border border-fg/10 bg-surface p-6 sm:p-8">
+          <h1 className="text-3xl font-bold text-fg">{project.title}</h1>
           <p className="mt-4 text-muted">{project.description}</p>
 
           {project.image ? (
-            <div className="mt-8 overflow-hidden rounded-xl border border-white/10">
+            <div className="mt-8 overflow-hidden rounded-xl border border-fg/10">
               <img
                 src={withBasePath(project.image)}
                 alt={project.title}
@@ -46,8 +46,8 @@ export default function ProjectPage({ params }: ProjectPageProps) {
           ) : null}
 
           <div className="mt-8 grid gap-6 lg:grid-cols-3">
-            <section className="rounded-xl border border-white/10 bg-bg p-4 lg:col-span-1">
-              <h2 className="text-lg font-semibold text-white">Tech Stack</h2>
+            <section className="rounded-xl border border-fg/10 bg-bg p-4 lg:col-span-1">
+              <h2 className="text-lg font-semibold text-fg">Tech Stack</h2>
               <ul className="mt-3 space-y-2 text-sm text-muted">
                 {project.tech.map((tech) => (
                   <li key={tech}>{tech}</li>
@@ -57,7 +57,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
 
             <section className="space-y-6 lg:col-span-2">
               <div>
-                <h2 className="text-xl font-semibold text-white">Project Overview</h2>
+                <h2 className="text-xl font-semibold text-fg">Project Overview</h2>
                 {project.highlights && project.highlights.length > 0 ? (
                   <ul className="mt-3 list-disc space-y-2 pl-5 text-muted">
                     {project.highlights.map((highlight) => (
@@ -77,7 +77,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                 href={project.github}
                 target="_blank"
                 rel="noreferrer"
-                className="rounded-full border border-white/20 px-4 py-2 text-sm text-white transition hover:bg-white/10"
+                className="rounded-full border border-fg/20 px-4 py-2 text-sm text-fg transition hover:bg-fg/10"
               >
                 View GitHub
               </a>

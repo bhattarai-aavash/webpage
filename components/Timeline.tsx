@@ -14,7 +14,7 @@ export default function Timeline() {
       className="py-20"
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-2xl font-bold text-white sm:text-3xl">Experience</h2>
+        <h2 className="text-2xl font-bold text-fg sm:text-3xl">Experience</h2>
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -27,7 +27,7 @@ export default function Timeline() {
               }
             }
           }}
-          className="mt-10 border-l border-white/10 pl-6"
+          className="mt-10 border-l border-fg/15 pl-6"
         >
           {experience.map((item) => (
             <motion.article
@@ -36,7 +36,7 @@ export default function Timeline() {
               className="relative mb-10"
             >
               <span className="absolute -left-[31px] top-2 h-3 w-3 rounded-full bg-accent" />
-              <h3 className="text-xl font-semibold text-white">{item.role}</h3>
+              <h3 className="text-xl font-semibold text-fg">{item.role}</h3>
               <p className="mt-1 text-sm text-muted">
                 {item.company} | {item.location} | {item.dates}
               </p>

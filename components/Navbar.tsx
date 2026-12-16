@@ -49,12 +49,12 @@ export default function Navbar() {
   }, []);
 
   const linkClass =
-    "relative text-sm font-medium text-white/80 transition hover:text-white dark:text-white/80";
+    "relative text-sm font-medium text-fg/80 transition hover:text-fg";
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-bg/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-fg/10 bg-bg/80 backdrop-blur-xl">
       <nav className="container mx-auto flex items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="#hero" className="text-lg font-semibold tracking-wide text-white">
+        <Link href="#hero" className="text-lg font-semibold tracking-wide text-fg">
           Portfolio
         </Link>
 
@@ -74,7 +74,7 @@ export default function Navbar() {
           {mounted && (
             <button
               type="button"
-              className="rounded-full border border-white/20 px-3 py-1 text-xs text-white/80 transition hover:bg-white/10"
+              className="rounded-full border border-fg/20 px-3 py-1 text-xs text-fg/80 transition hover:bg-fg/10"
               onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
             >
               {theme === "dark" ? "Light" : "Dark"}
@@ -84,7 +84,7 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="rounded-md p-2 text-white md:hidden"
+          className="rounded-md p-2 text-fg md:hidden"
           onClick={() => setIsOpen((prev) => !prev)}
           aria-label="Toggle menu"
         >
@@ -93,13 +93,13 @@ export default function Navbar() {
       </nav>
 
       {isOpen && (
-        <div className="border-t border-white/10 bg-surface/90 px-4 py-4 md:hidden">
+        <div className="border-t border-fg/10 bg-surface/95 px-4 py-4 md:hidden">
           <div className="container mx-auto flex flex-col gap-4 px-4 sm:px-6 lg:px-8">
             {sections.map((section) => (
               <a
                 key={section.id}
                 href={`#${section.id}`}
-                className="text-sm font-medium text-white/90"
+                className="text-sm font-medium text-fg/90"
                 onClick={() => setIsOpen(false)}
               >
                 {section.label}
@@ -108,7 +108,7 @@ export default function Navbar() {
             {mounted && (
               <button
                 type="button"
-                className="w-fit rounded-full border border-white/20 px-3 py-1 text-xs text-white/80"
+                className="w-fit rounded-full border border-fg/20 px-3 py-1 text-xs text-fg/80"
                 onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
               >
                 Switch to {theme === "dark" ? "Light" : "Dark"} mode

@@ -3,19 +3,23 @@
 @tailwind utilities;
 
 :root {
-  --color-primary: #4f46e5;
-  --color-accent: #22d3ee;
-  --color-bg: #030712;
-  --color-surface: #111827;
-  --color-text-muted: #9ca3af;
+  color-scheme: dark;
+  --color-primary: 79 70 229;
+  --color-accent: 34 211 238;
+  --color-bg: 3 7 18;
+  --color-surface: 17 24 39;
+  --color-fg: 255 255 255;
+  --color-text-muted: 156 163 175;
 }
 
 .light {
-  --color-primary: #4338ca;
-  --color-accent: #0891b2;
-  --color-bg: #f8fafc;
-  --color-surface: #ffffff;
-  --color-text-muted: #475569;
+  color-scheme: light;
+  --color-primary: 67 56 202;
+  --color-accent: 14 116 144;
+  --color-bg: 248 250 252;
+  --color-surface: 255 255 255;
+  --color-fg: 15 23 42;
+  --color-text-muted: 71 85 105;
 }
 
 html {
@@ -23,10 +27,6 @@ html {
 }
 
 body {
-  background-color: var(--color-bg);
-  color: #ffffff;
-}
-
-.light body {
-  color: #0f172a;
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-fg));
 }
